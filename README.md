@@ -29,6 +29,16 @@ Escrow, prize pool and daily rewards are owned by a 2-of-2 Safe at [`0xFAD0363a8
 
 `PyraDailyRewards` lives in `src/testnet/` because it was first run there. The same source is the one deployed on mainnet, and it checks the chain id itself.
 
+## Official $PYRA token
+
+The only official $PYRA token is on Robinhood Chain mainnet, chain ID 4663:
+
+```
+0xcbAcbb43819a29f4D864a6B9DE51E9Be1F244210
+```
+
+Name Pyra, symbol PYRA, 18 decimals. [View it on Blockscout](https://robinhoodchain.blockscout.com/token/0xcbAcbb43819a29f4D864a6B9DE51E9Be1F244210). It was launched on its own and is not built from this repository. Any other address using the PYRA name is not PYRA's.
+
 ## What each contract does
 
 | Contract | Responsibility |
